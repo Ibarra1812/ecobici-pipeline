@@ -1,0 +1,18 @@
+# Entorno
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Material de trabajo (specs, planes, exploración): no se entrega
+tmp/
+
+# Datos: se regeneran con python main.py (consigna §6). Solo se entregan los reportes.
+data/raw/*
+data/bronze/*
+data/silver/*
+data/gold/*
+!data/gold/reportes/
+data/gold/reportes/*
+!data/gold/reportes/*.csv
+!data/**/.gitkeep
